@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
-<meta name="description" content="BoldEdit Privacy Policy — editing and transcription happen on your iPhone; a video you schedule on TikTok is held on our server only until it is posted. Optional anonymous usage analytics; optional AI features send only transcript text to Google.">
+<meta name="description" content="BoldEdit Privacy Policy — editing and transcription happen on your iPhone; a video you schedule on TikTok is held on our server only until it is posted. Optional anonymous usage analytics; optional AI features send transcript text and sentence timings (for vlogs, also on-device footage labels) to Google Gemini through our server — never audio or video. Face detection stays on your iPhone.">
 <title>BoldEdit — Privacy Policy</title>
 <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -87,27 +87,28 @@
   <header>
     <span class="brand">BoldEdit</span>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 18, 2026</p>
+    <p class="updated">Last updated: October 23, 2026</p>
   </header>
 
   <p class="lede">BoldEdit (“we”, “our”, or “the app”) turns long videos into short, captioned clips. This policy explains what data the app handles and how. It reflects how the app actually works today.</p>
 
   <h2>Core principle: your media is processed on your device</h2>
-  <p>Your <strong>videos and audio are processed entirely on your iPhone</strong> — editing, transcription, and analysis never send them anywhere. A video leaves your device only when you explicitly publish it to a social platform you connected: it goes directly to TikTok or YouTube, or — for a post you schedule on TikTok — it waits on our scheduling server until it is posted and is then deleted (see <a href="#tiktok">“Posting to TikTok”</a> and <a href="#youtube">“Posting to YouTube”</a>). We never share your video or audio with anyone else. Speech-to-text (transcription) runs fully on-device — your audio is never sent anywhere for processing. The transcripts generated from your videos stay on your device too — unless you choose to use a Pro AI feature, which sends <strong>only the transcript text</strong> to Google (see <a href="#ai">“AI features”</a>).</p>
+  <p>Your <strong>videos and audio are processed entirely on your iPhone</strong> — editing, transcription, and analysis never send them anywhere. A video leaves your device only when you explicitly publish it to a social platform you connected: it goes directly to TikTok or YouTube, or — for a post you schedule on TikTok — it waits on our scheduling server until it is posted and is then deleted (see <a href="#tiktok">“Posting to TikTok”</a> and <a href="#youtube">“Posting to YouTube”</a>). We never share your video or audio with anyone else. Speech-to-text (transcription) runs fully on-device — your audio is never sent anywhere for processing. The transcripts generated from your videos stay on your device too — unless you choose to use a Pro AI feature, which sends <strong>text only</strong> — the transcript and its sentence timings (for vlogs, also the labels your iPhone gives your footage) — through our AI server to Google (see <a href="#ai">“AI features”</a>). Faces in your videos are detected only on your iPhone and never leave it (see <a href="#faces">“Face data”</a>).</p>
 
   <h2>Data processed on your device only</h2>
   <ul>
     <li><strong>Videos and audio</strong> you import or record — never sent anywhere to be edited or analyzed.</li>
     <li><strong>Transcription</strong>: on-device speech recognition. Audio never leaves your device to be transcribed.</li>
+    <li><strong>Face detection</strong>: where faces appear in the frame, found on your iPhone only, to place people in layouts (see <a href="#faces">“Face data”</a>).</li>
     <li><strong>Edits, captions, styles, and project files</strong>: stored locally on your device.</li>
   </ul>
   <p>Deleting the app removes all of this local content.</p>
 
   <h2>Settings sync (your own iCloud)</h2>
-  <p>A few small preferences — your <strong>caption language</strong> and <strong>default style</strong> — may sync across your devices through your personal <strong>iCloud account</strong> (Apple’s iCloud key-value storage). This lives in <strong>your</strong> iCloud, not on our servers, and we cannot read it. Your videos, audio, transcripts, and projects are <strong>not</strong> synced or backed up by the app — they stay on your device (the only exceptions are the transcript text you choose to send to an <a href="#ai">AI feature</a> and a video you schedule on TikTok, held on our server until it is posted).</p>
+  <p>A few small preferences — your <strong>caption language</strong> and <strong>default style</strong> — may sync across your devices through your personal <strong>iCloud account</strong> (Apple’s iCloud key-value storage). This lives in <strong>your</strong> iCloud, not on our servers, and we cannot read it. Your videos, audio, transcripts, and projects are <strong>not</strong> synced or backed up by the app — they stay on your device (the only exceptions are the text you choose to send to an <a href="#ai">AI feature</a> and a video you schedule on TikTok, held on our server until it is posted).</p>
 
-  <h2>Data we collect</h2>
-  <p>To manage subscriptions, we process a limited set of data through our payment processor. <strong>BoldEdit contains no advertising or tracking SDKs.</strong> The only usage data is our own optional, anonymous analytics — see <a href="#analytics">“Usage analytics”</a> below.</p>
+  <h2 id="data">Data we collect</h2>
+  <p>To sell and manage subscriptions, a limited set of data is processed by Apple (the App Store), by Superwall (which shows the upgrade screen), and by our own AI server. <strong>BoldEdit contains no advertising or tracking SDKs.</strong> The only usage data is our own optional, anonymous analytics — see <a href="#analytics">“Usage analytics”</a> below.</p>
   <div class="table-scroll">
     <table>
       <thead>
@@ -116,22 +117,27 @@
       <tbody>
         <tr>
           <td><strong>Purchase history</strong> (subscription status)</td>
-          <td>Manage your subscription and unlock premium features</td>
-          <td>RevenueCat</td>
+          <td>Process purchases, manage your subscription, and unlock Pro features</td>
+          <td>Apple (App Store)</td>
         </tr>
         <tr>
-          <td><strong>A device / user identifier</strong></td>
-          <td>Associate your subscription with your device</td>
-          <td>RevenueCat</td>
+          <td><strong>A device identifier</strong>, device model, language, time zone, and subscription status</td>
+          <td>Show the upgrade screen and offers that fit your device and subscription. If usage analytics is on, Superwall also receives upgrade-screen events (shown, closed, purchased) and session counts</td>
+          <td>Superwall</td>
+        </tr>
+        <tr>
+          <td><strong>AI usage count</strong> — how much AI you used this month, kept under your App Store subscription’s transaction number</td>
+          <td>Apply the monthly AI allowance included in Pro</td>
+          <td>Our AI server (hosted on Cloudflare)</td>
         </tr>
       </tbody>
     </table>
   </div>
-  <p>This data is <strong>linked to a device identifier</strong> but is <strong>not used to track you across other companies’ apps or websites</strong>.</p>
+  <p>This data is <strong>linked to your subscription or a device identifier</strong> but is <strong>not used to track you across other companies’ apps or websites</strong>. The text you send to an AI feature is not part of it: our AI server does not store it (see <a href="#ai">“AI features”</a>).</p>
   <p>We do <strong>not</strong> collect: your name, email, phone number, contacts, precise location, your photo library, or the <strong>content</strong> of your videos or audio — except a video you schedule on TikTok, which we hold only until it is posted (see <a href="#tiktok">“Posting to TikTok”</a>).</p>
 
   <h2 id="analytics">Usage analytics (optional)</h2>
-  <p>BoldEdit sends a few <strong>anonymous usage counts</strong> so we can see which parts of the app work and which don’t. Analytics is <strong>on by default</strong>, and you can turn it off at any time in <strong>Profile → Share usage analytics</strong>.</p>
+  <p>BoldEdit sends a few <strong>anonymous usage counts</strong> so we can see which parts of the app work and which don’t. Analytics is <strong>on by default</strong>, and you can turn it off at any time in <strong>Profile → Privacy &amp; Measurement → Share usage analytics</strong>.</p>
   <p><strong>What is sent.</strong> Only these three events. Every field comes from a fixed list of values built into the app, so no free text — no transcript, caption, title, or file name — can ever be put into an event.</p>
   <div class="table-scroll">
     <table>
@@ -161,14 +167,24 @@
   <p><strong>What is never sent:</strong> your videos, audio, transcripts, captions, titles, file names, your name, email, or location.</p>
   <p><strong>Not linked to you.</strong> Events are sent with a random identifier created on your device for analytics only. It is separate from the identifier used for your subscription, and we never combine analytics with your purchases, name, or email. Our analytics server does not store your IP address. Analytics is not used for advertising, is not used to track you across other companies’ apps or websites, and is never sold or shared.</p>
   <p><strong>How it is sent.</strong> Events wait in a small file on your device and are sent in batches, when you leave the app, to our own measurement service hosted on Cloudflare.</p>
-  <p><strong>Turning it off.</strong> Go to <strong>Profile → Share usage analytics</strong> and switch it off. From then on nothing is sent, and any events still waiting on your device are <strong>deleted immediately</strong>, together with the random analytics identifier; if you turn analytics back on, a new identifier is created.</p>
+  <p><strong>Turning it off.</strong> Go to <strong>Profile → Privacy &amp; Measurement → Share usage analytics</strong> and switch it off. From then on nothing is sent, and any events still waiting on your device are <strong>deleted immediately</strong>, together with the random analytics identifier; if you turn analytics back on, a new identifier is created.</p>
 
   <h2 id="ai">AI features (optional, Pro)</h2>
   <p>Some Pro features use a cloud AI model, <strong>Google Gemini</strong>, to work with the words spoken in your video.</p>
   <ul>
-    <li><strong>What is sent.</strong> <strong>Only text</strong> — the transcript of the video you are working on. Your <strong>video and audio are never sent to AI</strong>; transcription itself always runs on your iPhone.</li>
-    <li><strong>When.</strong> Only when you use a Pro AI feature. The first time, BoldEdit asks for your permission and tells you what will be sent; nothing is sent unless you agree. If you never use these features, no text leaves your device.</li>
-    <li><strong>Who receives it.</strong> The text is sent over an encrypted connection to Google’s Gemini API, which returns the result to your device. Google handles it under the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. BoldEdit does not keep a copy of the text on any server of ours, and does not link it to your subscription, use it for advertising, or use it to track you.</li>
+    <li><strong>What is sent.</strong> <strong>Only text</strong> — the transcript of the video you are working on, its language, and when each sentence starts and ends. For vlogs, also the labels your iPhone gives your footage (such as “beach” or “food”, created on your iPhone), how long each shot is, and the day it was filmed. Your <strong>audio, video, and photos are never sent</strong>, and neither is anything about the social accounts you connect; transcription itself always runs on your iPhone.</li>
+    <li><strong>When.</strong> Only when you use a Pro AI feature. The first time, BoldEdit asks for your permission, tells you exactly what will be sent, and asks you to confirm that you are 18 or older; nothing is sent unless you agree. If you never use these features, no text leaves your device. You can turn AI features off at any time in <strong>Profile → Privacy &amp; Measurement</strong>; from then on nothing more is sent, and BoldEdit asks again before using AI.</li>
+    <li><strong>Who receives it.</strong> The text is sent over an encrypted connection to BoldEdit’s AI server (hosted on Cloudflare). The server checks with Apple’s signed proof of purchase that you have an active Pro subscription, passes the text to Google’s Gemini API, and returns the result to your device. Our AI server <strong>does not store or log the text or the result</strong>; it keeps only a monthly usage count under your subscription’s transaction number, to apply the AI allowance included in Pro. Google handles the text under the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. BoldEdit does not use the text for advertising or to track you.</li>
+  </ul>
+
+  <h2 id="faces">Face data</h2>
+  <p>Some layouts follow the people in your video: the Podcast layout places each speaker, and vlogs put shots with faces first. To do this, BoldEdit uses Apple’s on-device face detection.</p>
+  <ul>
+    <li><strong>On your iPhone only.</strong> Faces are found only on your iPhone. BoldEdit does not recognize who someone is; it keeps only where a face appears in the frame.</li>
+    <li><strong>What it is used for.</strong> Only for placing people in layouts and ordering vlog shots — never for advertising, tracking, identification, or any other purpose.</li>
+    <li><strong>Where it is kept.</strong> Face positions are saved with your project on your iPhone. They are <strong>never sent to any server, cloud, or AI</strong> (including Google Gemini), and never sold or shared.</li>
+    <li><strong>Your permission.</strong> The first time a feature needs faces, BoldEdit explains this and asks for your permission. You can turn face detection off at any time in <strong>Profile → Privacy &amp; Measurement → Face detection</strong>; editing still works — layouts just don’t follow faces.</li>
+    <li><strong>Deleting it.</strong> Deleting a project deletes its face positions; deleting the app removes them all.</li>
   </ul>
 
   <h2 id="tiktok">Posting to TikTok (optional)</h2>
@@ -194,15 +210,15 @@
   </ul>
 
   <h2>How we protect your data</h2>
-  <p>Because BoldEdit has no user accounts, the most important protection is structural: <strong>your videos and audio are processed only on your own device</strong>, a copy leaves it only when you publish (a scheduled TikTok video waits on our server until it is posted, then is deleted), and your transcripts leave it only as text you choose to send to an AI feature. Data that is never collected cannot be exposed. The measures below protect the small amount of sensitive data that does exist &mdash; the credentials for the accounts you choose to connect and the videos you schedule.</p>
+  <p>Because BoldEdit has no user accounts, the most important protection is structural: <strong>your videos and audio are processed only on your own device</strong>, a copy leaves it only when you publish (a scheduled TikTok video waits on our server until it is posted, then is deleted), your transcripts leave it only as text you choose to send to an AI feature, and face data never leaves it. Data that is never collected cannot be exposed. The measures below protect the small amount of sensitive data that does exist &mdash; the credentials for the accounts you choose to connect and the videos you schedule.</p>
   <ul>
     <li><strong>Encryption in transit.</strong> Every network request BoldEdit makes uses HTTPS with TLS. When you post now, the video travels <strong>directly from your device to TikTok or YouTube</strong> over that encrypted connection. A video you schedule on TikTok is the only one stored on a server we operate, and only until it is posted.</li>
 
     <li><strong>Encryption at rest.</strong> Account credentials kept on your device (your Google tokens and your TikTok server key) are stored in the <strong>iOS Keychain</strong>, encrypted by the device&rsquo;s hardware-backed security. They are written with the <code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code> protection class, which means they can be read only after you have unlocked the device since it was last restarted, and they are <strong>never synchronised to iCloud and never carried to another device</strong> by a backup or restore. On our scheduling server, TikTok tokens are stored encrypted.</li>
 
-    <li><strong>Access control.</strong> We operate no user database, and the only media we store is a scheduled TikTok video until it is posted, so there is no administrative console, no export, and no support tool through which your content could be reached. Scheduled videos are reachable only through private, time-limited links, and no employee, contractor, or third party working for us views them.</li>
+    <li><strong>Access control.</strong> We operate no user account database — the only per-subscription record we keep is the monthly AI usage count — and the only media we store is a scheduled TikTok video until it is posted, so there is no administrative console, no export, and no support tool through which your content could be reached. Scheduled videos are reachable only through private, time-limited links, and no employee, contractor, or third party working for us views them.</li>
 
-    <li><strong>The services we operate.</strong> Our scheduling server completes TikTok sign-in (attaching TikTok&rsquo;s confidential client secret, a step that cannot safely happen inside a mobile app), keeps the encrypted TikTok tokens, and holds the videos you schedule on TikTok until they are posted, as described in <a href="#tiktok">“Posting to TikTok”</a>. YouTube does not use it at all; your device talks to Google directly. Our measurement service receives only the optional analytics events described in <a href="#analytics">“Usage analytics”</a> and does not store your IP address.</li>
+    <li><strong>The services we operate.</strong> Our scheduling server completes TikTok sign-in (attaching TikTok&rsquo;s confidential client secret, a step that cannot safely happen inside a mobile app), keeps the encrypted TikTok tokens, and holds the videos you schedule on TikTok until they are posted, as described in <a href="#tiktok">“Posting to TikTok”</a>. YouTube does not use it at all; your device talks to Google directly. Our measurement service receives only the optional analytics events described in <a href="#analytics">“Usage analytics”</a> and does not store your IP address. Our AI server checks your subscription with Apple’s signed proof of purchase, passes the text of a Pro AI request to Google Gemini, and stores neither the text nor the result — only a monthly usage count, as described in <a href="#ai">“AI features”</a>.</li>
 
     <li><strong>Least privilege.</strong> BoldEdit requests the narrowest permissions its features require and nothing more. For YouTube that is permission to upload a video and to read the connected channel&rsquo;s name so the app can show you which channel a post will go to; we do <strong>not</strong> request permission to manage, edit, or delete anything on your channel.</li>
 
@@ -215,10 +231,10 @@
 
   <h2>Third-party services</h2>
   <ul>
-    <li><strong>RevenueCat</strong> — subscription management — <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a></li>
-    <li><strong>Google</strong> — Gemini API, only if you use Pro AI features (transcript text only, see <a href="#ai">“AI features”</a>); YouTube, only if you connect a channel (see <a href="#youtube">“Posting to YouTube”</a>) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
-    <li><strong>Cloudflare</strong> — hosts our own measurement service, which receives the optional usage analytics (see <a href="#analytics">“Usage analytics”</a>), and our TikTok scheduling server, which stores scheduled videos until they are posted — <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">cloudflare.com/privacypolicy</a></li>
-    <li><strong>Apple</strong> — the App Store processes purchases under Apple’s standard terms.</li>
+    <li><strong>Superwall</strong> — shows the upgrade screen (see <a href="#data">“Data we collect”</a>) — <a href="https://superwall.com/privacy" target="_blank" rel="noopener noreferrer">superwall.com/privacy</a></li>
+    <li><strong>Google</strong> — Gemini API, only if you use Pro AI features (transcript text and timings, through our AI server; see <a href="#ai">“AI features”</a>); YouTube, only if you connect a channel (see <a href="#youtube">“Posting to YouTube”</a>) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+    <li><strong>Cloudflare</strong> — hosts our own measurement service, which receives the optional usage analytics (see <a href="#analytics">“Usage analytics”</a>), our TikTok scheduling server, which stores scheduled videos until they are posted, and our AI server, which passes Pro AI requests to Google without storing their text — <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">cloudflare.com/privacypolicy</a></li>
+    <li><strong>Apple</strong> — the App Store processes purchases and keeps your subscription status under Apple’s standard terms; face detection uses Apple’s on-device tools and sends nothing to Apple.</li>
   </ul>
 
   <h2>Accounts</h2>
@@ -228,9 +244,10 @@
   <p>Depending on your region, you may have the right to access, correct, or delete your data.</p>
   <ul>
     <li><strong>Media</strong>: your videos/audio are processed only on your device and leave it only when you post to TikTok or YouTube; a scheduled TikTok video is deleted from our server once posted, or when you cancel it or disconnect (see <a href="#tiktok">“Posting to TikTok”</a> and <a href="#youtube">“Posting to YouTube”</a>); deleting the app removes local content.</li>
-    <li><strong>Purchase data</strong> held by our processor (RevenueCat): contact us (below) and we will action access or deletion requests.</li>
-    <li><strong>Analytics</strong>: optional — turn it off in Profile → Share usage analytics; this stops sending and deletes any events still waiting on your device. Because analytics events are not linked to you, we cannot find the events of a specific person on our server.</li>
-    <li><strong>AI features</strong>: optional — if you don’t use them, no text leaves your device. Text you do send is processed by Google as described in <a href="#ai">“AI features”</a>.</li>
+    <li><strong>Purchase data</strong>: your purchase history is held by Apple and can be managed in your Apple account; for the data held by Superwall or the AI usage count on our AI server, contact us (below) and we will action access or deletion requests.</li>
+    <li><strong>Analytics</strong>: optional — turn it off in Profile → Privacy &amp; Measurement → Share usage analytics; this stops sending and deletes any events still waiting on your device. Because analytics events are not linked to you, we cannot find the events of a specific person on our server.</li>
+    <li><strong>AI features</strong>: optional — if you don’t use them, no text leaves your device; turn them off any time in Profile → Privacy &amp; Measurement. Text you do send is passed through our AI server without being stored and processed by Google as described in <a href="#ai">“AI features”</a>.</li>
+    <li><strong>Face data</strong>: stays on your iPhone — turn face detection off in Profile → Privacy &amp; Measurement, or delete the project to delete its face positions (see <a href="#faces">“Face data”</a>).</li>
   </ul>
 
   <h2>Children</h2>
@@ -243,9 +260,6 @@
   <p>Questions about this policy or your data? Email us at <a href="mailto:boldeditsupport@gmail.com">boldeditsupport@gmail.com</a>.</p>
 
   <footer>
-    <div style="margin-bottom:10px">
-      <a href="/">Home</a> · <a href="/features/">Features</a> · <a href="/publishing/">Publishing</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
-    </div>
     © 2026 BoldEdit · <a href="mailto:boldeditsupport@gmail.com">boldeditsupport@gmail.com</a>
   </footer>
 </main>
