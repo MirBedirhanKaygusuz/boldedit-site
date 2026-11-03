@@ -87,7 +87,7 @@
   <header>
     <span class="brand">BoldEdit</span>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 23, 2026</p>
+    <p class="updated">Last updated: November 3, 2026</p>
   </header>
 
   <p class="lede">BoldEdit (“we”, “our”, or “the app”) turns long videos into short, captioned clips. This policy explains what data the app handles and how. It reflects how the app actually works today.</p>
@@ -122,7 +122,7 @@
         </tr>
         <tr>
           <td><strong>A device identifier</strong>, device model, language, time zone, and subscription status</td>
-          <td>Show the upgrade screen and offers that fit your device and subscription. If usage analytics is on, Superwall also receives upgrade-screen events (shown, closed, purchased) and session counts</td>
+          <td>Show the upgrade screen and offers that fit your device and subscription. Superwall receives this basic information even when usage analytics is off, because the upgrade screen cannot be shown without it; it is used only for that screen, not for analytics or tracking. If usage analytics is on, Superwall also receives upgrade-screen events (shown, closed, purchased) and session counts</td>
           <td>Superwall</td>
         </tr>
         <tr>
@@ -133,7 +133,7 @@
       </tbody>
     </table>
   </div>
-  <p>This data is <strong>linked to your subscription or a device identifier</strong> but is <strong>not used to track you across other companies’ apps or websites</strong>. The text you send to an AI feature is not part of it: our AI server does not store it (see <a href="#ai">“AI features”</a>).</p>
+  <p>This data is tied only to your subscription or a device identifier — <strong>never to your name, email, or an account</strong> (BoldEdit has no accounts) — and is <strong>not used to track you across other companies’ apps or websites</strong>. The text you send to an AI feature is not part of it: our AI server does not store it (see <a href="#ai">“AI features”</a>).</p>
   <p>We do <strong>not</strong> collect: your name, email, phone number, contacts, precise location, your photo library, or the <strong>content</strong> of your videos or audio — except a video you schedule on TikTok, which we hold only until it is posted (see <a href="#tiktok">“Posting to TikTok”</a>).</p>
 
   <h2 id="analytics">Usage analytics (optional)</h2>
@@ -148,7 +148,7 @@
         <tr>
           <td><strong>paywall_shown</strong></td>
           <td>The upgrade screen appears</td>
-          <td><code>trigger</code> — what opened it: export, schedule, translate, vocabulary, autoClips, profile, style, or transcript</td>
+          <td><code>trigger</code> — what opened it: export, schedule, translate, vocabulary, autoClips, autoEdit, profile, style, or transcript</td>
         </tr>
         <tr>
           <td><strong>paywall_result</strong></td>
@@ -165,9 +165,9 @@
   </div>
   <p>Each event also carries the time it happened and a version number for the event format.</p>
   <p><strong>What is never sent:</strong> your videos, audio, transcripts, captions, titles, file names, your name, email, or location.</p>
-  <p><strong>Not linked to you.</strong> Events are sent with a random identifier created on your device for analytics only. It is separate from the identifier used for your subscription, and we never combine analytics with your purchases, name, or email. Our analytics server does not store your IP address. Analytics is not used for advertising, is not used to track you across other companies’ apps or websites, and is never sold or shared.</p>
+  <p><strong>Not linked to you.</strong> Events are sent with a random identifier created on your device for analytics only. It is separate from the identifier used for your subscription, and we never combine analytics with your purchases, name, or email. (With analytics on, Superwall separately receives upgrade-screen events together with the basic device information described in “Data we collect”.) Our analytics server does not store your IP address. Analytics is not used for advertising, is not used to track you across other companies’ apps or websites, and is never sold or shared.</p>
   <p><strong>How it is sent.</strong> Events wait in a small file on your device and are sent in batches, when you leave the app, to our own measurement service hosted on Cloudflare.</p>
-  <p><strong>Turning it off.</strong> Go to <strong>Profile → Privacy &amp; Measurement → Share usage analytics</strong> and switch it off. From then on nothing is sent, and any events still waiting on your device are <strong>deleted immediately</strong>, together with the random analytics identifier; if you turn analytics back on, a new identifier is created.</p>
+  <p><strong>Turning it off.</strong> Go to <strong>Profile → Privacy &amp; Measurement → Share usage analytics</strong> and switch it off. From then on BoldEdit sends no analytics events and Superwall receives no upgrade-screen events or session counts, and any events still waiting on your device are <strong>deleted immediately</strong>, together with the random analytics identifier; if you turn analytics back on, a new identifier is created. The upgrade screen still needs the basic device information described in “Data we collect” to appear.</p>
 
   <h2 id="ai">AI features (optional, Pro)</h2>
   <p>Some Pro features use a cloud AI model, <strong>Google Gemini</strong>, to work with the words spoken in your video.</p>
